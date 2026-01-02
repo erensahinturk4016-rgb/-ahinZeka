@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Benim Sitem</title>
+</head>
+<body>
+  <h1>Merhaba! Bu benim ilk sitem</h1>
+  <p>Site açmayı öğrendim 🎉</p>
+</body>
+</html>
